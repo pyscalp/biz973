@@ -1,0 +1,21 @@
+import { Outlet } from 'react-router-dom';
+import Navbar from './components/Navbar';
+import Footer from './components/Footer';
+
+/**
+ * Main application component that sets up the layout with Navbar, content, and Footer.
+ * @returns {JSX.Element} The App component.
+ */
+function App() {
+  return (
+    <div className="flex flex-col min-h-screen">
+      <Navbar />
+      <main className="flex-grow">
+        <Outlet />
+      </main>
+      <Footer />
+    </div>
+  );
+}
+
+export default App;

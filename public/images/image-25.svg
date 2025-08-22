@@ -1,0 +1,5 @@
+<!-- public/images/image2.svg -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="#50C878">
+  <polygon points="100,10 190,190 10,190" />
+  <circle cx="100" cy="100" r="40" fill="#F8F8F8"/>
+</svg>
